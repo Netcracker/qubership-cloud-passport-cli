@@ -1,2 +1,2 @@
-qubership-cloud-passport-cli==2.3.4
+qubership-cloud-passport-cli==2.3.8
 click==8.1.3
